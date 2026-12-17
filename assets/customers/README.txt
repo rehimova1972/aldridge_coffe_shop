@@ -1,0 +1,1 @@
+Müştəri fotolarını bu qovluğa əlavə edin və script.js daxilində customerPhotos siyahısını doldurun.

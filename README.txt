@@ -1,0 +1,8 @@
+ALDRIDGE COFFEE SHOP — İSTİFADƏ QAYDASI
+1. ZIP arxivini açın, index.html faylını brauzerdə açın.
+2. GitHub Pages üçün index.html, style.css, script.js və assets qovluğunu repozitoriyanın əsas hissəsinə yükləyin. Settings > Pages > Deploy from a branch > main / root seçin.
+3. Altı müştəri şəkli artıq qalereyaya əlavə edilib. Yeni müştəri şəkilləri: assets/customers qovluğuna şəkilləri əlavə edin, script.js faylında customerPhotos siyahısını doldurun. Məsələn: const customerPhotos=[{src:'assets/customers/photo-1.webp',name:'Guest photo'}];
+4. Əlaqə: restoranın email və WhatsApp nömrəsi verilmədiyi üçün config.email və config.whatsapp boşdur. Facebook mesajı hazırlamaq və kopyalamaq aktivdir. Email veriləndə config.email dəyərinə yazın (mailto); WhatsApp təsdiqlənəndə config.whatsapp dəyərinə beynəlxalq nömrə yazın. Avtomatik email göndərişi üçün restoran sahibinin təsdiqlədiyi Formspree endpoint-i config.formEndpoint sahəsinə daxil edin və xidmət tərəfdə aktivləşdirin. Heç bir gizli açarı frontend koduna yazmayın.
+5. Menyu: script.js daxilində menu obyekti mətn menyusudur. Altı təqdim edilmiş menyu şəkli assets/menu qovluğundadır. Müxtəlif illərə aid qiymətlər fərqlənir; yayımdan əvvəl restoran sahibi ilə təsdiqləyin. Mətn menyusu əsasən vintage menyular və ağ səhər yeməyi menyusundan götürülüb.
+6. Qiymət paylanmasının verilmiş faizləri 115% edir, buna görə saytda yanıltıcı qrafik əvəzinə $10–20 / 19 nəfərin bildirdiyi diapazon göstərilir.
+7. Şəkillər istifadəçinin təqdim etdiyi materiallardır; yayımdan əvvəl istifadə icazəsini yoxlayın. Xəritə üçün internet bağlantısı lazımdır.
