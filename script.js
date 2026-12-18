@@ -1,7 +1,7 @@
 'use strict';
 // Əlaqə konfiqurasiyası: yalnız restoran sahibinin təsdiqlədiyi məlumatı yazın.
 // Email üçün mailto açılır; avtomatik göndəriş üçün Formspree endpoint əlavə edilə bilər.
-const config={email:'ruhin.qocayev.97@gmail.com',whatsapp:'+994702364144',formEndpoint:'https://formspree.io/f/mbgyknwv',facebook:'https://www.facebook.com/Aldridgecoffeeshop'};
+const config={email:'',whatsapp:'',formEndpoint:'',facebook:'https://www.facebook.com/Aldridgecoffeeshop'};
 // Müştəri fotolarını assets/customers qovluğuna qoyub aşağıdakı siyahıya əlavə edin.
 const customerPhotos=[
   {src:'assets/customers/guest-1.jpg',name:'Omelette and toast'},
